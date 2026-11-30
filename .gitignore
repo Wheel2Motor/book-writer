@@ -1,21 +1,25 @@
-# Python 缓存与虚拟环境
+# Python caches and virtual environments / Python 缓存与虚拟环境
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 
-# 项目根目录下的构建与验证产物
+# Build and preview output / 构建与验证产物
 /build/
 /_build/
 /book/
 /qa/
+/*/book-writer/build/
+/*/book-writer/_build/
+/*/book-writer/book/
+/*/book-writer/qa/
 
-# 本地环境变量
+# Local environment settings / 本地环境变量
 .env
 .env.*
 !.env.example
 
-# 操作系统生成的文件
+# Operating system files / 操作系统生成的文件
 .DS_Store
 Thumbs.db
 Desktop.ini
